@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wechat-agent-bridge-tvif"
+version = "0.1.0"
+description = "Text / voice / image / file: let AI agents send all four from your own WeChat account via a local hook (MCP + CLI)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { file = "LICENSE" }
+keywords = ["wechat", "mcp", "ai-agent", "voice-message", "automation"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = []
+
+[project.scripts]
+wechat-agent-bridge = "wechat_agent_bridge.cli:main"
+wechat-agent-bridge-mcp = "wechat_agent_bridge.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

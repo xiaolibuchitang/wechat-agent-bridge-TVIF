@@ -1,0 +1,25 @@
+# 个人数据与凭据，永远不要提交
+contacts.json
+aliases.json
+*.token
+hook-token.txt
+wechatagent-hook.token
+.env
+.env.*
+state/
+*.silk
+*.pcm
+
+# Python 构建与测试产物
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.idea/
+.deploy/
